@@ -1,0 +1,43 @@
+Metadata-Version: 2.4
+Name: elnemer-ai
+Version: 1.0.0
+Summary: Sovereign Enterprise AI & Polyglot Agentic SDK by Eng. Mahmoud Bek ElNemer
+Author-email: "Eng. Mahmoud Bek ElNemer" <tt21913@gmail.com>
+Project-URL: Homepage, https://elnemer-ai.com
+Project-URL: Repository, https://github.com/ElNeMeR70/elnemer-ai
+Project-URL: Bug Tracker, https://github.com/ElNeMeR70/elnemer-ai/issues
+Keywords: ai,agents,arabic-nlp,swarm,rag,elnemer
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Text Processing :: Linguistic
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# elnemer-ai
+
+Python SDK for Agentic AI, Autonomous Workflows, and Arabic NLP Processing.
+Created by Eng. Mahmoud Bek ElNemer (@ElNeMeR70).
+
+## Features
+- Agent and Swarm Orchestration Engine
+- Arabic text normalization and diacritics removal
+- Jummal value calculation
+
+## Installation
+```bash
+pip install .
+```
+
+## Usage
+```python
+import elnemer_ai
+
+agent = elnemer_ai.Agent(name="Worker", role="Processor")
+result = agent.run("Data pipeline check")
+print(result)
+```
+
+## License
+MIT

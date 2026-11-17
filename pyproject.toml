@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elnemer-ai"
+version = "1.0.0"
+authors = [
+  { name="Eng. Mahmoud Bek ElNemer", email="tt21913@gmail.com" },
+]
+description = "Sovereign Enterprise AI & Polyglot Agentic SDK by Eng. Mahmoud Bek ElNemer"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+keywords = ["ai", "agents", "arabic-nlp", "swarm", "rag", "elnemer"]
+dependencies = []
+
+[project.urls]
+"Homepage" = "https://elnemer-ai.com"
+"Repository" = "https://github.com/ElNeMeR70/elnemer-ai"
+"Bug Tracker" = "https://github.com/ElNeMeR70/elnemer-ai/issues"
+
+[project.scripts]
+elnemer-ai = "elnemer_ai.cli:main"

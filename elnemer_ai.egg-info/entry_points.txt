@@ -1,0 +1,2 @@
+[console_scripts]
+elnemer-ai = elnemer_ai.cli:main
